@@ -1,0 +1,5 @@
+crewai[google-genai]==1.15.54
+tavily-python==0.8.5
+scrapegraph-py==2.3.1
+jinja2
+python-dotenv

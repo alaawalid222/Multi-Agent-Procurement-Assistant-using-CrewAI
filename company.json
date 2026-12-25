@@ -1,0 +1,19 @@
+{
+  "company": {
+    "name": "Nile Tech Solutions",
+    "industry": "Software services",
+    "about": "A 40-person software company buying equipment for its staff.",
+    "priorities": "Reliability, local warranty, good value for money."
+  },
+  "request": {
+    "product": "business laptop",
+    "quantity": 10,
+    "budget_per_unit": 45000,
+    "currency": "EGP",
+    "country": "egypt",
+    "required_specs": ["16 GB RAM or more", "512 GB SSD or more", "Intel Core i5 / AMD Ryzen 5 or better"],
+    "websites": ["amazon.eg", "noon.com", "jumia.com.eg", "btech.com", "2b.com.eg"]
+  },
+  "ranking_weights": {"price": 0.35, "specs": 0.45, "value": 0.20},
+  "max_pages_to_scrape": 10
+}
